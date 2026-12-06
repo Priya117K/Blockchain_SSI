@@ -1,10 +1,7 @@
-
- 
-  Self Sovereign Identity using Blockchain ( #This line is for testing pull shark )
+Self Sovereign Identity using Blockchain ( #This line is for testing pull shark )
 
 A decentralized identity management system built using Ethereum Blockchain, Solidity, MetaMask, Ganache, and Remix IDE.
-
-  Project Overview
+Project Overview
 
 This project implements a **Self Sovereign Identity (SSI)** system where users can:
 
@@ -16,7 +13,7 @@ This project implements a **Self Sovereign Identity (SSI)** system where users c
 The project demonstrates how blockchain can eliminate centralized identity management systems and improve trust, privacy, and security.
 
 
-🛠️ Technologies Used
+Technologies Used
 
  Technology                    Purpose 
 
@@ -29,32 +26,32 @@ The project demonstrates how blockchain can eliminate centralized identity manag
 
 
 
- ✨ Features
+Features
 
-✅ Identity Registration  
-✅ Credential Issuing  
-✅ Credential Verification  
-✅ Decentralized Authentication  
-✅ Ethereum Smart Contract Integration  
-✅ Secure Blockchain Storage  
+ Identity Registration  
+ Credential Issuing  
+ Credential Verification  
+ Decentralized Authentication  
+ Ethereum Smart Contract Integration  
+ Secure Blockchain Storage  
 
- ⚙️ Workflow
+ Workflow
 
-1️⃣ Register Identity
+ Register Identity
 Users register their identity through the smart contract.
 
- 2️⃣ Issue Credential
+  Issue Credential
 Authorized issuer provides credentials to users.
 
- 3️⃣ Verify Credential
+  Verify Credential
 Verifier validates the credential authenticity directly from blockchain.
 
-📁 Project Structure 
+ Project Structure 
 
 
 <img width="241" height="369" alt="Screenshot 2026-03-23 203439" src="https://github.com/user-attachments/assets/bbd99388-4b6a-4289-97ce-69954816106f" />
 
- 🔗 Blockchain Components
+Blockchain Components
 
  Smart Contracts
  
@@ -67,7 +64,7 @@ Verifier validates the credential authenticity directly from blockchain.
 - MetaMask for wallet interaction
 - Remix IDE for deployment/testing
 
- 📸 Screenshots
+Screenshots
  Ganache Setup
 <img width="1366" height="768" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/61929209-141d-47af-951d-5d410f91c53b" />
 
@@ -100,7 +97,7 @@ Credential Verification
 <img width="1366" height="768" alt="Screenshot (37)" src="https://github.com/user-attachments/assets/decb78de-47e4-40c7-8270-e328ecd01f16" />
 <img width="1366" height="768" alt="Screenshot (36)" src="https://github.com/user-attachments/assets/e8b31948-9f8d-42ac-8351-b3aef1b6a192" />
 
-🔒 Advantages of SSI
+Advantages of SSI
 
 - User-controlled identity
 - Improved privacy
@@ -108,7 +105,7 @@ Credential Verification
 - Tamper-proof verification
 - No centralized authority dependency
 
- 📈 Future Enhancements
+Future Enhancements
 
 - IPFS Integration
 - Multi-chain Support
@@ -116,7 +113,7 @@ Credential Verification
 - Biometric Authentication
 - Web3 Frontend Integration
 
- 📜 License
+License
 
 This project is developed for educational and academic purposes.
 
