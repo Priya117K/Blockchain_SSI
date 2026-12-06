@@ -1,12 +1,10 @@
 
- // Work in progress, to update readme
- // This will soon be updated , till then enjoy this older version of readme :) 
  
- 🔐 Self Sovereign Identity using Blockchain ( #This line is for testing pull shark )
+  Self Sovereign Identity using Blockchain ( #This line is for testing pull shark )
 
 A decentralized identity management system built using Ethereum Blockchain, Solidity, MetaMask, Ganache, and Remix IDE.
 
- 🚀 Project Overview
+  Project Overview
 
 This project implements a **Self Sovereign Identity (SSI)** system where users can:
 
