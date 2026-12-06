@@ -1,4 +1,4 @@
-Self Sovereign Identity using Blockchain ( #This line is for testing pull shark )
+## Self Sovereign Identity using Blockchain 
 
 A decentralized identity management system built using Ethereum Blockchain, Solidity, MetaMask, Ganache, and Remix IDE.
 Project Overview
@@ -116,5 +116,3 @@ Future Enhancements
 License
 
 This project is developed for educational and academic purposes.
-
-(#This particular line is for pull shark )
